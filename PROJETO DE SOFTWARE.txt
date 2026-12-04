@@ -1,0 +1,5 @@
+Projeto de Gestão de Software
+
+Este projeto foi criado como parte da atividade prática da disciplina de Projeto de Software.
+
+Objetivo: praticar o gerenciamento de configuração de software, utilizando o Git e o GitHub para armazenar, organizar e atualizar artefatos do projeto.]
